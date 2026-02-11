@@ -1,0 +1,8 @@
+{
+  "name": "MNFP Official Business Ecosystem",
+  "description": "A premium business platform for entrepreneurs featuring global strategies, commerce, and AI-driven consultancy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
